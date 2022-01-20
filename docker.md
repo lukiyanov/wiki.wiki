@@ -101,8 +101,8 @@ docker image rm bin.unicorn.local/example:latest
 
 * [ARG](https://docs.docker.com/engine/reference/builder/#arg) - позволяет параметризировать образы, конкретный аргумент подставляется пользователем при создании контейнера из этого образа
 * [RUN](https://docs.docker.com/engine/reference/builder/#run) - выполняет команды в шелле
-* [COPY](https://docs.docker.com/engine/reference/builder/#copy) - позволяет копировать файлы с хоста в образ
-* [ENV](https://docs.docker.com/engine/reference/builder/#env) - утанавливает переменные окружения
+* [COPY](https://docs.docker.com/engine/reference/builder/#copy) - копирует файлы с хоста в образ
+* [ENV](https://docs.docker.com/engine/reference/builder/#env) - устанавливает переменные окружения
 
 ## Запуск нескольких контейнеров и организация взаимодействия
 
